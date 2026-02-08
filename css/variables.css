@@ -1,0 +1,48 @@
+:root {
+  /* Colors */
+  --color-bg-main: #0a0e17; /* Deep Navy/Black for premium feel */
+  --color-bg-secondary: #111625; /* Slightly lighter for cards/sections */
+  --color-primary: #1a2a44; /* Accents */
+  
+  --color-text-main: #ffffff;
+  --color-text-muted: #a0a8b8;
+  
+  --color-accent-green: #00ff88; /* Bright Green for CTA as requested */
+  --color-accent-green-hover: #00cc6a;
+  
+  --color-gold: #ffd700; /* For highlighting "Premium" aspects */
+  
+  /* Typography */
+  --font-main: 'Noto Sans JP', sans-serif;
+  --font-heading: 'Inter', sans-serif;
+  
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 2rem;
+  --spacing-lg: 4rem;
+  --spacing-xl: 8rem;
+  
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+  
+  /* Shadows */
+  --shadow-glow: 0 0 20px rgba(0, 255, 136, 0.2);
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--color-bg-main);
+  color: var(--color-text-main);
+  margin: 0;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
